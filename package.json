@@ -6,7 +6,10 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node src/bot.js",
-    "dev": "nodemon src/bot.js"
+    "dev": "nodemon src/bot.js",
+    "start:termux": "termux-wake-lock && node src/bot.js",
+    "dev:termux": "termux-wake-lock && nodemon src/bot.js",
+    "termux:unlock": "termux-wake-unlock || true"
   },
   "repository": {
     "type": "git",
